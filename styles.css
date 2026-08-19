@@ -243,6 +243,10 @@ button { font: inherit; }
 .project-info small { color: var(--accent); font-size: 9px; font-weight: 800; letter-spacing: .11em; text-transform: uppercase; }
 .project-info h3 { margin: 10px 0 12px; font: 700 28px/1.05 "Manrope",sans-serif; letter-spacing: -.04em; }
 .project-info p { max-width: 320px; margin: 0; color: var(--muted); font-size: 13px; }
+.project-actions { position: relative; z-index: 2; display: flex; flex-wrap: wrap; gap: 7px; margin-top: 20px; }
+.project-actions a { padding: 8px 11px; border: 1px solid var(--line); border-radius: 999px; background: white; color: var(--ink); font-size: 9px; font-weight: 800; transition: background .25s ease,color .25s ease,border-color .25s ease; }
+.project-actions a:first-child { border-color: var(--dark); background: var(--dark); color: white; }
+.project-actions a:hover { border-color: var(--accent); background: var(--accent); color: white; }
 .project-info > strong { position: absolute; right: 22px; bottom: 16px; font: 800 54px/1 "Manrope",sans-serif; color: rgba(22,139,104,.08); }
 .project-link-note { margin: 15px 0 0; color: var(--muted); font-size: 10px; }
 .project-link-note code { color: var(--accent); }
