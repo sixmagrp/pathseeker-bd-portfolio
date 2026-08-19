@@ -222,6 +222,30 @@ button { font: inherit; }
 .contact-section h2 { font-size: clamp(44px,5vw,70px); max-width: 760px; }
 .contact-links { display: flex; flex-direction: column; border-top: 1px solid rgba(18,20,24,.25); }
 .contact-links a { display: flex; justify-content: space-between; padding: 18px 0; border-bottom: 1px solid rgba(18,20,24,.25); font-weight: 700; }
+
+.projects-section { padding: 115px 0 125px; overflow: hidden; background: #eef1ec; }
+.projects-heading { display: flex; align-items: end; justify-content: space-between; gap: 35px; margin-bottom: 42px; }
+.projects-heading h2 { margin: 0; font: 700 clamp(42px,5vw,68px)/.98 "Manrope",sans-serif; letter-spacing: -.055em; }
+.project-controls { display: flex; gap: 8px; }
+.project-arrow { width: 48px; height: 48px; border: 1px solid var(--line); border-radius: 50%; background: var(--paper); color: var(--ink); cursor: pointer; font-size: 20px; transition: background .25s ease, color .25s ease, transform .25s ease; }
+.project-arrow:hover { background: var(--dark); color: white; transform: translateY(-2px); }
+.project-rail { display: flex; gap: 18px; padding: 5px max(0px,calc((100vw - 1180px)/2)) 28px 0; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: thin; scrollbar-color: var(--accent) rgba(16,33,29,.08); cursor: grab; user-select: none; }
+.project-rail.dragging { cursor: grabbing; scroll-snap-type: none; }
+.project-card { flex: 0 0 min(410px,82vw); scroll-snap-align: start; overflow: hidden; border: 1px solid rgba(16,33,29,.09); border-radius: 25px; background: var(--paper); box-shadow: 0 15px 40px rgba(16,33,29,.07); transition: transform .35s ease, box-shadow .35s ease; }
+.project-card:hover { transform: translateY(-7px); box-shadow: 0 25px 55px rgba(16,33,29,.14); }
+.project-thumb { position: relative; height: 265px; overflow: hidden; }
+.project-thumb::after { content: ""; position: absolute; inset: 50% 0 0; background: linear-gradient(transparent,rgba(16,33,29,.65)); }
+.project-thumb img { width: 100%; height: 100%; display: block; object-fit: cover; transition: transform .7s cubic-bezier(.2,.7,.2,1),filter .3s ease; }
+.project-card:hover .project-thumb img { transform: scale(1.045); filter: saturate(1.08); }
+.project-thumb span { position: absolute; z-index: 1; right: 17px; bottom: 16px; padding: 8px 11px; border-radius: 999px; background: rgba(255,255,255,.9); color: var(--ink); font-size: 10px; font-weight: 800; opacity: 0; transform: translateY(6px); transition: .25s ease; }
+.project-card:hover .project-thumb span { opacity: 1; transform: none; }
+.project-info { position: relative; min-height: 210px; padding: 24px; }
+.project-info small { color: var(--accent); font-size: 9px; font-weight: 800; letter-spacing: .11em; text-transform: uppercase; }
+.project-info h3 { margin: 10px 0 12px; font: 700 28px/1.05 "Manrope",sans-serif; letter-spacing: -.04em; }
+.project-info p { max-width: 320px; margin: 0; color: var(--muted); font-size: 13px; }
+.project-info > strong { position: absolute; right: 22px; bottom: 16px; font: 800 54px/1 "Manrope",sans-serif; color: rgba(22,139,104,.08); }
+.project-link-note { margin: 15px 0 0; color: var(--muted); font-size: 10px; }
+.project-link-note code { color: var(--accent); }
 footer { background: var(--ink); color: #9198a5; padding: 28px 0; }
 .footer-inner { display: flex; justify-content: space-between; font-size: 12px; }
 
@@ -267,6 +291,12 @@ footer { background: var(--ink); color: #9198a5; padding: 28px 0; }
   .footer-inner { flex-direction: column; gap: 5px; }
   .statement-band, #experience, .fit-section, .about, .contact-section { padding-top: 80px; padding-bottom: 80px; }
   .field-notes { padding: 80px 0; }
+  .projects-section { padding: 80px 0; }
+  .projects-heading { align-items: end; margin-bottom: 28px; }
+  .projects-heading h2 { font-size: 42px; }
+  .project-arrow { width: 42px; height: 42px; }
+  .project-card { flex-basis: 84vw; }
+  .project-thumb { height: 235px; }
   .field-notes { overflow: hidden; }
   .field-notes .section-shell { width: 100%; }
   .field-notes .section-heading { width: calc(100% - 28px); margin-left: auto; margin-right: auto; }
