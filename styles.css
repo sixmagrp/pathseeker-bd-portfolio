@@ -324,6 +324,11 @@ body {
 .case-meta { padding-right: 45px; min-height: 38px; flex-direction: column; gap: 2px; }
 .case-main h3 { font-size: clamp(29px,3vw,42px); margin-top: 28px; }
 .case-main > p { margin-top: auto; padding-top: 28px; }
+.case-highlight { position: relative; z-index: 1; margin-top: 18px; padding: 14px 15px; border-left: 3px solid var(--accent-green); border-radius: 0 12px 12px 0; background: rgba(22,139,104,.07); }
+.case-highlight span { display: block; margin-bottom: 4px; color: var(--accent); font-size: 9px; font-weight: 800; letter-spacing: .11em; text-transform: uppercase; }
+.case-highlight p { margin: 0; color: #555e5a; font-size: 12px; line-height: 1.5; }
+.case-card:first-child .case-highlight { background: rgba(134,188,37,.08); }
+.case-card:first-child .case-highlight p { color: #c7d4cf; }
 .case-points { position: relative; z-index: 1; }
 .case-stat { position: relative; z-index: 1; display: flex; align-items: baseline; gap: 10px; width: auto; margin-top: 24px; padding: 20px 0 0; border: 0; border-top: 1px solid var(--line); text-align: left; }
 .case-card:first-child .case-stat { border-top-color: rgba(255,255,255,.14); }
