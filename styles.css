@@ -267,9 +267,18 @@ footer { background: var(--ink); color: #9198a5; padding: 28px 0; }
   .footer-inner { flex-direction: column; gap: 5px; }
   .statement-band, #experience, .fit-section, .about, .contact-section { padding-top: 80px; padding-bottom: 80px; }
   .field-notes { padding: 80px 0; }
-  .activity-collage { height: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-  .activity-photo { position: relative; inset: auto; width: 100%; height: 210px; transform: none; border-width: 4px; }
-  .collage-note { position: relative; left: auto; top: auto; transform: none; width: auto; grid-column: 1 / -1; order: -1; }
+  .field-notes { overflow: hidden; }
+  .field-notes .section-shell { width: 100%; }
+  .field-notes .section-heading { width: calc(100% - 28px); margin-left: auto; margin-right: auto; }
+  .activity-collage { height: 510px; display: flex; align-items: center; gap: 14px; margin-top: 8px; padding: 28px 11vw 42px; overflow-x: auto; overflow-y: hidden; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-inline: contain; }
+  .activity-collage::-webkit-scrollbar { display: none; }
+  .activity-collage::after { content: ""; flex: 0 0 1px; height: 1px; }
+  .activity-photo { position: relative; inset: auto; flex: 0 0 76vw; width: 76vw; height: 405px; border: 7px solid rgba(255,255,255,.9); border-bottom-width: 38px; border-radius: 2px; scroll-snap-align: center; box-shadow: 0 20px 45px rgba(16,33,29,.17); }
+  .activity-photo:nth-of-type(odd) { transform: rotate(-2deg); }
+  .activity-photo:nth-of-type(even) { transform: rotate(2deg); }
+  .activity-photo:hover { transform: translateY(-5px) rotate(0deg) scale(1.01) !important; }
+  .collage-note { position: relative; left: auto; top: auto; order: -1; flex: 0 0 68vw; width: 68vw; min-height: 240px; display: flex; flex-direction: column; justify-content: flex-end; transform: rotate(-2deg); scroll-snap-align: center; }
+  .collage-note small { display: block; margin-top: 10px; color: #a9dca9; }
   .logo-rail { grid-template-columns: 1fr; margin-bottom: 65px; }
   .logo-rail-label { height: 42px; border-right: 0; border-bottom: 1px solid var(--line); }
 }
