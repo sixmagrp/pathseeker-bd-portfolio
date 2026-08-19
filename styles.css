@@ -410,6 +410,12 @@ footer { margin-top: 0; }
   .case-stat { display: flex; position: relative; left: auto; right: auto; bottom: auto; text-align: left; }
   .case-main { padding-bottom: 0; }
   .role-match { padding: 22px; }
+  .about { gap: 26px; }
+  .about h2 { font-size: 39px; line-height: 1.02; letter-spacing: -.045em; }
+  .about-detail > p { max-width: 34rem; font-size: 15px; line-height: 1.62; }
+  .about-detail > p:first-child { font-size: 17px; line-height: 1.55; }
+  .mini-details { margin-top: 35px; gap: 10px; }
+  .mini-details div { padding: 15px; }
 }
 
 /* Editorial hero portrait */
