@@ -69,7 +69,7 @@ If you have less than 30 minutes:
 ## Notes on current metrics
 
 - MLC: 9-person sponsorship team including Bai; 3 sponsors secured; BCA still in discussion.
-- Gapaian: approximately 20 user interviews; 15-screen prototype.
+- Gapaian: contributed the most ideas adopted in the group PRD; developed a 15-screen prototype.
 - Kitabisa: several mentoring groups with 5 mentees per group; 95% engagement/satisfaction from CV.
 - DWDG: internal leadership workshop; activity design, team briefing, speaker outreach and coordination.
 
