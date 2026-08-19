@@ -423,7 +423,7 @@ footer { margin-top: 0; }
 }
 
 /* Editorial hero portrait */
-.hero { grid-template-columns: minmax(0,1.32fr) minmax(310px,.68fr); grid-template-rows: auto auto; align-content: center; }
+.hero { grid-template-columns: minmax(0,1.32fr) minmax(310px,.68fr); grid-template-rows: auto; align-content: center; }
 .hero-portrait { position: relative; align-self: center; min-height: 570px; margin: 0; padding: 85px 0 12px 38px; }
 .hero-portrait::before,.hero-portrait::after { display: none; }
 .work-deck { position: absolute; inset: 0 0 72px 0; z-index: 0; pointer-events: none; }
@@ -563,4 +563,44 @@ footer { margin-top: 0; }
   .case-main h3 { margin-top: 16px; font-size: 30px; }
   .case-card:hover .case-main { transform: none; }
   .case-stat,.case-card:first-child .case-stat { display: flex; width: 100%; margin-top: 22px; }
+}
+
+/* Mobile impact bento */
+@media (max-width: 700px) {
+  .impact-strip { display: grid; grid-template-columns: 1.08fr .92fr; gap: 10px; padding: 0; border: 0; border-radius: 0; background: transparent; box-shadow: none; backdrop-filter: none; overflow: visible; }
+  .impact-intro { grid-column: 1 / -1; min-height: 150px; padding: 25px; border-radius: 24px; background: linear-gradient(135deg,#10211d,#14332d); box-shadow: 0 18px 38px rgba(16,33,29,.16); }
+  .impact-intro span { color: #9bd2aa; }
+  .impact-intro strong { max-width: 280px; margin-top: 9px; font-size: 25px; line-height: 1.08; }
+  .impact-item { position: relative; min-height: 155px; display: flex; flex-direction: column; align-items: flex-start; justify-content: space-between; gap: 18px; padding: 22px; overflow: hidden; border: 0 !important; border-radius: 21px; background: #f9faf6; box-shadow: 0 10px 25px rgba(16,33,29,.07); }
+  .impact-item::after { position: absolute; right: 14px; top: 11px; color: rgba(16,33,29,.18); font: 800 10px "Manrope",sans-serif; letter-spacing: .08em; }
+  .impact-item:nth-child(2)::after { content: "01"; }
+  .impact-item:nth-child(3)::after { content: "02"; }
+  .impact-item:nth-child(4)::after { content: "03"; }
+  .impact-item:nth-child(5)::after { content: "04"; }
+  .impact-item:nth-child(2) { background: #e8f5d8; }
+  .impact-item:nth-child(3) { background: #daf3eb; }
+  .impact-item:nth-child(4) { grid-column: span 2; min-height: 135px; display: grid; grid-template-columns: auto 1fr; align-items: end; justify-content: start; background: linear-gradient(115deg,#dff4e6,#dcedf5); }
+  .impact-item:nth-child(5) { grid-column: span 2; min-height: 135px; display: grid; grid-template-columns: auto 1fr; align-items: end; justify-content: start; background: var(--dark); }
+  .impact-item strong { font-size: 46px; }
+  .impact-item:nth-child(4) strong { font-size: 43px; }
+  .impact-item:nth-child(5) strong { color: #b9ef72; }
+  .impact-item span { max-width: 135px; font-size: 11px; }
+  .impact-item:nth-child(4) span,.impact-item:nth-child(5) span { max-width: 165px; padding-bottom: 3px; }
+  .impact-item:nth-child(5) span { color: #c1cec9; }
+  .impact-item:nth-child(5)::after { color: rgba(255,255,255,.25); }
+  .impact-item:hover { transform: translateY(-3px); }
+}
+
+/* Minimal mobile impact layout */
+@media (max-width: 700px) {
+  .impact-strip { display: block; overflow: hidden; border: 1px solid var(--line); border-radius: 22px; background: var(--paper); box-shadow: 0 14px 35px rgba(16,33,29,.07); }
+  .impact-intro { min-height: 0; padding: 24px; border-radius: 0; background: var(--dark); box-shadow: none; }
+  .impact-intro span { color: #9bc5a8; }
+  .impact-intro strong { margin-top: 6px; font-size: 21px; }
+  .impact-item,.impact-item:nth-child(2),.impact-item:nth-child(3),.impact-item:nth-child(4),.impact-item:nth-child(5) { min-height: 0; display: grid; grid-template-columns: 105px 1fr; align-items: center; gap: 15px; padding: 21px 24px; border: 0 !important; border-bottom: 1px solid var(--line) !important; border-radius: 0; background: var(--paper); box-shadow: none; }
+  .impact-item:last-child { border-bottom: 0 !important; }
+  .impact-item::after,.impact-item:nth-child(2)::after,.impact-item:nth-child(3)::after,.impact-item:nth-child(4)::after,.impact-item:nth-child(5)::after { display: none; content: none; }
+  .impact-item strong,.impact-item:nth-child(4) strong,.impact-item:nth-child(5) strong { color: var(--accent); font-size: 35px; }
+  .impact-item span,.impact-item:nth-child(4) span,.impact-item:nth-child(5) span { max-width: none; padding: 0; color: var(--muted); font-size: 11px; }
+  .impact-item:hover { transform: none; background: rgba(22,139,104,.045); }
 }
